@@ -1,9 +1,9 @@
 module chi-boilerplate
 
-go 1.17
+go 1.24
 
 require (
-	github.com/go-chi/chi/v5 v5.0.7
+	github.com/go-chi/chi/v5 v5.4.0
 	github.com/go-chi/cors v1.2.1
 	github.com/sirupsen/logrus v1.4.2
 	github.com/spf13/viper v1.10.1
